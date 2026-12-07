@@ -47,7 +47,15 @@
       </button>
     </div>
     <div id="mobile-menu" hidden style="display:none;max-height:calc(100dvh - 80px)" class="lg:hidden border-t border-purple-500/20 bg-black/95 px-6 py-5 flex-col gap-5 text-sm uppercase tracking-widest overflow-y-auto">
-        <a href="#services" class="hover:text-purple-400 transition">Services</a>
+        <details id="mobile-services">
+          <summary class="cursor-pointer list-none flex items-center justify-between hover:text-purple-400 transition py-2">Services <span aria-hidden="true">⌄</span></summary>
+          <div class="mt-2 pl-4 border-l border-purple-500/30 flex flex-col gap-3 normal-case tracking-normal">
+            <a href="#services" class="block py-2 hover:text-purple-400 transition">AI Consulting &amp; Strategy</a>
+            <a href="#services" class="block py-2 hover:text-purple-400 transition">AI Agents &amp; Automation</a>
+            <a href="#contact" class="block py-2 hover:text-purple-400 transition">Corporate AI Training</a>
+            <a href="#contact" class="block py-2 hover:text-purple-400 transition">One-to-One AI Training</a>
+          </div>
+        </details>
         <a href="#contact" class="hover:text-purple-400 transition">Corporate Training</a>
         <a href="/learn-ai/" class="text-cyan-400 hover:text-purple-400 transition">AI Seminars</a>
         <a href="#about" class="hover:text-purple-400 transition">About</a>
@@ -60,6 +68,7 @@
       const menu = document.getElementById('mobile-menu');
       const services = document.getElementById('desktop-services');
       function closeMobile() {
+        document.getElementById('mobile-services').open = false;
         menu.hidden = true;
         menu.style.display = 'none';
         toggle.setAttribute('aria-expanded', 'false');
