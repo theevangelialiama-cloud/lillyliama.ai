@@ -31,13 +31,13 @@
         <details id="desktop-services" class="relative">
           <summary class="cursor-pointer list-none hover:text-purple-400 transition flex items-center gap-2">Services <span aria-hidden="true">⌄</span></summary>
           <div class="absolute left-0 top-full mt-4 w-72 rounded-2xl bg-zinc-950 border border-purple-500/30 shadow-xl p-4 flex flex-col gap-4 normal-case tracking-normal">
-            <a href="#services" class="hover:text-purple-400 transition">AI Consulting &amp; Strategy</a>
-            <a href="#services" class="hover:text-purple-400 transition">AI Agents &amp; Automation</a>
-            <a href="#contact" class="hover:text-purple-400 transition">Corporate AI Training</a>
-            <a href="#contact" class="hover:text-purple-400 transition">One-to-One AI Training</a>
+            <a href="/ai-consulting/" class="hover:text-purple-400 transition">AI Consulting &amp; Strategy</a>
+            <a href="/ai-automation/" class="hover:text-purple-400 transition">AI Agents &amp; Automation</a>
+            <a href="/corporate-training/" class="hover:text-purple-400 transition">Corporate AI Training</a>
+            <a href="/private-training/" class="hover:text-purple-400 transition">One-to-One AI Training</a>
           </div>
         </details>
-        <a href="#contact" class="hover:text-purple-400 transition">Corporate Training</a>
+        <a href="/corporate-training/" class="hover:text-purple-400 transition">Corporate Training</a>
         <a href="/learn-ai/" class="text-cyan-400 hover:text-purple-400 transition">AI Seminars</a>
         <a href="#about" class="hover:text-purple-400 transition">About</a>
         <a href="#contact" class="hover:text-purple-400 transition">Contact</a>
@@ -50,13 +50,13 @@
         <details id="mobile-services">
           <summary class="cursor-pointer list-none flex items-center justify-between hover:text-purple-400 transition py-2">Services <span aria-hidden="true">⌄</span></summary>
           <div class="mt-2 pl-4 border-l border-purple-500/30 flex flex-col gap-3 normal-case tracking-normal">
-            <a href="#services" class="block py-2 hover:text-purple-400 transition">AI Consulting &amp; Strategy</a>
-            <a href="#services" class="block py-2 hover:text-purple-400 transition">AI Agents &amp; Automation</a>
-            <a href="#contact" class="block py-2 hover:text-purple-400 transition">Corporate AI Training</a>
-            <a href="#contact" class="block py-2 hover:text-purple-400 transition">One-to-One AI Training</a>
+            <a href="/ai-consulting/" class="block py-2 hover:text-purple-400 transition">AI Consulting &amp; Strategy</a>
+            <a href="/ai-automation/" class="block py-2 hover:text-purple-400 transition">AI Agents &amp; Automation</a>
+            <a href="/corporate-training/" class="block py-2 hover:text-purple-400 transition">Corporate AI Training</a>
+            <a href="/private-training/" class="block py-2 hover:text-purple-400 transition">One-to-One AI Training</a>
           </div>
         </details>
-        <a href="#contact" class="hover:text-purple-400 transition">Corporate Training</a>
+        <a href="/corporate-training/" class="hover:text-purple-400 transition">Corporate Training</a>
         <a href="/learn-ai/" class="text-cyan-400 hover:text-purple-400 transition">AI Seminars</a>
         <a href="#about" class="hover:text-purple-400 transition">About</a>
         <a href="#contact" class="hover:text-purple-400 transition">Contact</a>
@@ -154,23 +154,33 @@
 
 
   <!-- Services -->
-  <section id="services" class="py-24 px-6 max-w-6xl mx-auto">
-    <h2 class="text-4xl font-bold text-center mb-16">AI That Works For You</h2>
-    <div class="grid md:grid-cols-3 gap-8">
-      <div class="bg-zinc-950 border border-purple-500/20 p-8 rounded-3xl hover:border-purple-500 transition group">
-        <div class="bg-gradient-to-br from-cyan-400 to-purple-600 w-14 h-14 rounded-2xl flex items-center justify-center mb-6 text-3xl text-black">🤖</div>
-        <h3 class="text-2xl font-semibold mb-3">AI Consulting & Strategy</h3>
-        <p class="text-gray-400">Build a clear AI strategy tailored to your business, goals and budget.</p>
+  <section id="services" class="py-24 px-6 max-w-6xl mx-auto scroll-mt-24">
+    <h2 class="text-4xl font-bold text-center mb-4">AI That Works For You</h2>
+    <p class="text-gray-400 text-center text-lg mb-12">Practical AI solutions tailored to your business, your people and your goals.</p>
+    <div class="grid md:grid-cols-2 gap-8">
+      <div class="bg-zinc-950 border border-purple-500/20 p-8 rounded-3xl hover:border-purple-500 transition group flex flex-col">
+        <div class="bg-gradient-to-br from-cyan-400 to-purple-600 w-14 h-14 rounded-2xl flex items-center justify-center mb-6 text-2xl text-black"><i class="fa-solid fa-briefcase" aria-hidden="true"></i></div>
+        <h3 class="text-2xl font-semibold mb-3">AI Consulting &amp; Strategy</h3>
+        <p class="text-gray-400 mb-6">Identify high-value AI opportunities and build a clear roadmap aligned with your business objectives.</p>
+        <a href="/ai-consulting/" class="mt-auto text-cyan-400 font-semibold hover:text-purple-400 transition">Explore AI Consulting →</a>
       </div>
-      <div class="bg-zinc-950 border border-purple-500/20 p-8 rounded-3xl hover:border-purple-500 transition group">
-        <div class="bg-gradient-to-br from-cyan-400 to-purple-600 w-14 h-14 rounded-2xl flex items-center justify-center mb-6 text-3xl text-black">📈</div>
-        <h3 class="text-2xl font-semibold mb-3">Automation & Efficiency</h3>
-        <p class="text-gray-400">Automate repetitive tasks and free your team to focus on high-value work.</p>
+      <div class="bg-zinc-950 border border-purple-500/20 p-8 rounded-3xl hover:border-purple-500 transition group flex flex-col">
+        <div class="bg-gradient-to-br from-cyan-400 to-purple-600 w-14 h-14 rounded-2xl flex items-center justify-center mb-6 text-2xl text-black"><i class="fa-solid fa-diagram-project" aria-hidden="true"></i></div>
+        <h3 class="text-2xl font-semibold mb-3">AI Agents &amp; Automation</h3>
+        <p class="text-gray-400 mb-6">Streamline workflows, automate repetitive tasks and integrate intelligent AI assistants into your daily operations.</p>
+        <a href="/ai-automation/" class="mt-auto text-cyan-400 font-semibold hover:text-purple-400 transition">Explore Automation →</a>
       </div>
-      <div class="bg-zinc-950 border border-purple-500/20 p-8 rounded-3xl hover:border-purple-500 transition group">
-        <div class="bg-gradient-to-br from-cyan-400 to-purple-600 w-14 h-14 rounded-2xl flex items-center justify-center mb-6 text-3xl text-black">🌱</div>
-        <h3 class="text-2xl font-semibold mb-3">AI Training & Workshops</h3>
-        <p class="text-gray-400">Equip your teams with practical AI skills they can use immediately.</p>
+      <div class="bg-zinc-950 border border-purple-500/20 p-8 rounded-3xl hover:border-purple-500 transition group flex flex-col">
+        <div class="bg-gradient-to-br from-cyan-400 to-purple-600 w-14 h-14 rounded-2xl flex items-center justify-center mb-6 text-2xl text-black"><i class="fa-solid fa-users" aria-hidden="true"></i></div>
+        <h3 class="text-2xl font-semibold mb-3">Corporate AI Training</h3>
+        <p class="text-gray-400 mb-6">Empower your teams with customised, hands-on AI training based on their actual business tasks. Online or on-site.</p>
+        <a href="/corporate-training/" class="mt-auto text-cyan-400 font-semibold hover:text-purple-400 transition">Explore Corporate Training →</a>
+      </div>
+      <div class="bg-zinc-950 border border-purple-500/20 p-8 rounded-3xl hover:border-purple-500 transition group flex flex-col">
+        <div class="bg-gradient-to-br from-cyan-400 to-purple-600 w-14 h-14 rounded-2xl flex items-center justify-center mb-6 text-2xl text-black"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i></div>
+        <h3 class="text-2xl font-semibold mb-3">One-to-One AI Training</h3>
+        <p class="text-gray-400 mb-6">Personalised AI training tailored to your profession, experience, individual needs and goals.</p>
+        <a href="/private-training/" class="mt-auto text-cyan-400 font-semibold hover:text-purple-400 transition">Explore Private Training →</a>
       </div>
     </div>
   </section>
