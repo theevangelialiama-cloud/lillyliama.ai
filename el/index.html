@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <link rel="icon" type="image/png" sizes="512x512" href="/favicon.png">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LillyLiama.ai • Λύσεις AI για την ανάπτυξη της επιχείρησής σας</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+  <style>
+    body { font-family: 'Inter', system-ui, sans-serif; }
+    .hero-bg {
+      background: linear-gradient(135deg, #0a0a0a 0%, #1a0033 100%);
+    }
+    .logo-gradient {
+      background: linear-gradient(90deg, #00f0ff, #8b5cf6);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+  </style>
+  <link rel="canonical" href="https://lillyliama.ai/el/">
+  <link rel="alternate" hreflang="en" href="https://lillyliama.ai/">
+  <link rel="alternate" hreflang="el" href="https://lillyliama.ai/el/">
+  <link rel="alternate" hreflang="x-default" href="https://lillyliama.ai/">
+</head>
+<body class="bg-black text-white overflow-x-hidden">
+  <!-- Navigation -->
+  <nav class="fixed top-0 w-full z-50 bg-black/80 backdrop-blur-md border-b border-purple-500/20">
+    <div class="max-w-6xl mx-auto px-3 sm:px-6 py-5 flex justify-between items-center">
+      <div class="flex items-center gap-3">
+        <img src="/logo.png" alt="LillyLiama.ai" class="h-10 w-auto">
+        <span class="text-lg sm:text-2xl font-bold logo-gradient">LillyLiama.ai</span>
+      </div>
+      <div class="hidden 2xl:flex items-center gap-4 text-sm uppercase tracking-widest">
+        <details id="desktop-services" class="relative">
+          <summary class="cursor-pointer list-none hover:text-purple-400 transition flex items-center gap-2">Υπηρεσίες <span aria-hidden="true">⌄</span></summary>
+          <div class="absolute left-0 top-full mt-4 w-72 rounded-2xl bg-zinc-950 border border-purple-500/30 shadow-xl p-4 flex flex-col gap-4 normal-case tracking-normal">
+            <a href="/ai-consulting/" class="hover:text-purple-400 transition">Συμβουλευτική &amp; Στρατηγική AI</a>
+            <a href="/ai-automation/" class="hover:text-purple-400 transition">AI Agents &amp; Αυτοματισμοί</a>
+            <a href="/corporate-training/" class="hover:text-purple-400 transition">Εταιρική Εκπαίδευση AI</a>
+            <a href="/private-training/" class="hover:text-purple-400 transition">Ατομική Εκπαίδευση AI</a>
+          </div>
+        </details>
+        <a href="/corporate-training/" class="hover:text-purple-400 transition">Εταιρική Εκπαίδευση</a>
+        <a href="/learn-ai/" class="text-cyan-400 hover:text-purple-400 transition">Σεμινάρια AI</a>
+        <a href="#testimonials" class="hover:text-purple-400 transition">Αξιολογήσεις</a>
+        <a href="#about" class="hover:text-purple-400 transition">Σχετικά</a>
+        <a href="#contact" class="hover:text-purple-400 transition">Επικοινωνία</a>
+      </div>
+      <div class="flex items-center gap-2 md:gap-4 ml-3 shrink-0"><div class="flex items-center gap-2 text-xs font-semibold tracking-normal shrink-0" aria-label="Γλώσσα"><a href="/" lang="en" hreflang="en" class="text-gray-300 hover:text-cyan-400" data-language="en">EN</a><span class="text-gray-500">|</span><a href="/el/" lang="el" hreflang="el" aria-current="page" class="text-cyan-400" data-language="el">GR</a></div>
+      <button id="mobile-menu-toggle" type="button" class="2xl:hidden shrink-0 p-3 text-white hover:text-purple-400 transition" aria-label="Άνοιγμα ή κλείσιμο μενού" aria-expanded="false" aria-controls="mobile-menu">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+      </div>
+    </div>
+    <div id="mobile-menu" hidden style="display:none;max-height:calc(100dvh - 80px)" class="2xl:hidden border-t border-purple-500/20 bg-black/95 px-6 py-5 flex-col gap-5 text-sm uppercase tracking-widest overflow-y-auto">
+        <details id="mobile-services">
+          <summary class="cursor-pointer list-none flex items-center justify-between hover:text-purple-400 transition py-2">Υπηρεσίες <span aria-hidden="true">⌄</span></summary>
+          <div class="mt-2 pl-4 border-l border-purple-500/30 flex flex-col gap-3 normal-case tracking-normal">
+            <a href="/ai-consulting/" class="block py-2 hover:text-purple-400 transition">Συμβουλευτική &amp; Στρατηγική AI</a>
+            <a href="/ai-automation/" class="block py-2 hover:text-purple-400 transition">AI Agents &amp; Αυτοματισμοί</a>
+            <a href="/corporate-training/" class="block py-2 hover:text-purple-400 transition">Εταιρική Εκπαίδευση AI</a>
+            <a href="/private-training/" class="block py-2 hover:text-purple-400 transition">Ατομική Εκπαίδευση AI</a>
+          </div>
+        </details>
+        <a href="/corporate-training/" class="hover:text-purple-400 transition">Εταιρική Εκπαίδευση</a>
+        <a href="/learn-ai/" class="text-cyan-400 hover:text-purple-400 transition">Σεμινάρια AI</a>
+        <a href="#testimonials" class="hover:text-purple-400 transition">Αξιολογήσεις</a>
+        <a href="#about" class="hover:text-purple-400 transition">Σχετικά</a>
+        <a href="#contact" class="hover:text-purple-400 transition">Επικοινωνία</a>
+    </div>
+  </nav>
+  <script>
+    (() => {
+      const toggle = document.getElementById('mobile-menu-toggle');
+      const menu = document.getElementById('mobile-menu');
+      const services = document.getElementById('desktop-services');
+      function closeMobile() {
+        document.getElementById('mobile-services').open = false;
+        menu.hidden = true;
+        menu.style.display = 'none';
+        toggle.setAttribute('aria-expanded', 'false');
+      }
+      toggle.addEventListener('click', () => {
+        const open = menu.hidden;
+        menu.hidden = !open;
+        menu.style.display = open ? 'flex' : 'none';
+        toggle.setAttribute('aria-expanded', String(open));
+      });
+      menu.querySelectorAll('a').forEach(a => a.addEventListener('click', closeMobile));
+      services.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { services.open = false; }));
+      document.addEventListener('click', e => {
+        if (!services.contains(e.target)) services.open = false;
+        if (!menu.contains(e.target) && !toggle.contains(e.target)) closeMobile();
+      });
+      window.matchMedia('(min-width: 1536px)').addEventListener('change', closeMobile);
+      document.addEventListener('keydown', e => {
+        if (e.key === 'Escape') {
+          if (!menu.hidden) { closeMobile(); toggle.focus(); }
+          if (services.open) { services.open = false; services.querySelector('summary').focus(); }
+        }
+      });
+    })();
+  </script>
+
+  <!-- Hero -->
+  <section class="hero-bg flex items-center justify-center text-center px-6 pt-32 pb-12">
+    <div class="max-w-6xl w-full mx-auto">
+      <div class="grid lg:grid-cols-[55fr_45fr] gap-8 lg:gap-12 items-center">
+        <div class="min-w-0">
+      <div class="flex justify-center mb-8">
+        <img src="/logo.png" alt="LillyLiama.ai Logo" class="h-40 w-auto drop-shadow-2xl">
+      </div>
+      <h1 class="text-6xl md:text-7xl font-bold mb-4 tracking-tight">
+        LillyLiama<span class="logo-gradient">.ai</span>
+      </h1>
+
+          <p class="text-2xl md:text-3xl text-purple-300 mb-4">
+            Μετατρέψτε την τεχνητή νοημοσύνη σε ανταγωνιστικό σας πλεονέκτημα.
+          </p>
+          <p class="text-lg text-gray-300 mb-4">
+            Πρακτική συμβουλευτική AI, έξυπνοι αυτοματισμοί και βιωματική εκπαίδευση για επιχειρήσεις και επαγγελματίες.
+          </p>
+          <p class="text-sm text-gray-400 mb-8">
+            20+ χρόνια εμπειρίας | Πρώην στέλεχος Deloitte &amp; Arthur Andersen
+          </p>
+          <div class="flex flex-col items-center gap-4">
+            <a href="https://calendly.com/evangelialiama/30min"
+               class="inline-block bg-gradient-to-r from-cyan-400 to-purple-600 text-white px-12 py-5 rounded-2xl text-xl font-semibold hover:scale-105 transition duration-300 shadow-lg">
+              Κλείστε μια δωρεάν 15λεπτη συνάντηση γνωριμίας
+            </a>
+            <a href="#services"
+               class="inline-block border border-purple-500 text-white font-bold text-lg px-10 py-5 rounded-2xl hover:scale-105 transition duration-300">
+              Ανακαλύψτε τις υπηρεσίες AI
+            </a>
+          </div>
+        </div>
+        <div class="flex justify-center">
+          <img src="/Lilly-62.jpg"
+               alt="Lilly Liama — Σύμβουλος ψηφιακού μετασχηματισμού με AI"
+               class="w-full max-w-md rounded-3xl shadow-2xl border border-purple-500/30">
+        </div>
+      </div>
+      <div class="mt-8 text-center">
+        <p class="text-cyan-400 font-semibold tracking-wider mb-4">
+          ΝΕΟ • ΖΩΝΤΑΝΟ ΔΙΑΔΙΚΤΥΑΚΟ ΣΕΜΙΝΑΡΙΟ • 16 &amp; 17 ΙΑΝΟΥΑΡΙΟΥ 2027
+        </p>
+      
+        <a href="/learn-ai/"
+           class="inline-block bg-gradient-to-r from-cyan-400 to-purple-600
+                  text-white font-bold text-lg px-10 py-5 rounded-2xl
+                  shadow-lg hover:scale-105 transition duration-300">
+          Learn AI with Lilly – Δείτε το σεμινάριο →
+        </a>
+      
+        <p class="text-gray-400 text-sm mt-4">
+          Δύο ημέρες πρακτικής εκπαίδευσης AI • 10:00–14:00
+        </p>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Υπηρεσίες -->
+  <section id="services" class="py-24 px-6 max-w-6xl mx-auto scroll-mt-24">
+    <h2 class="text-4xl font-bold text-center mb-4">Τεχνητή Νοημοσύνη που δουλεύει για εσάς</h2>
+    <p class="text-gray-400 text-center text-lg mb-12">Πρακτικές λύσεις AI, προσαρμοσμένες στην επιχείρησή σας, στους ανθρώπους σας και στους στόχους σας.</p>
+    <div class="grid md:grid-cols-2 gap-8">
+      <div class="bg-zinc-950 border border-purple-500/20 p-8 rounded-3xl hover:border-purple-500 transition group flex flex-col">
+        <div class="bg-gradient-to-br from-cyan-400 to-purple-600 w-14 h-14 rounded-2xl flex items-center justify-center mb-6 text-2xl text-black"><i class="fa-solid fa-briefcase" aria-hidden="true"></i></div>
+        <h3 class="text-2xl font-semibold mb-3">Συμβουλευτική &amp; Στρατηγική AI</h3>
+        <p class="text-gray-400 mb-6">Εντοπίστε ευκαιρίες υψηλής αξίας για την αξιοποίηση του AI και δημιουργήστε έναν σαφή οδικό χάρτη με βάση τους επιχειρηματικούς σας στόχους.</p>
+        <a href="/ai-consulting/" class="mt-auto text-cyan-400 font-semibold hover:text-purple-400 transition">Δείτε τη συμβουλευτική AI →</a>
+      </div>
+      <div class="bg-zinc-950 border border-purple-500/20 p-8 rounded-3xl hover:border-purple-500 transition group flex flex-col">
+        <div class="bg-gradient-to-br from-cyan-400 to-purple-600 w-14 h-14 rounded-2xl flex items-center justify-center mb-6 text-2xl text-black"><i class="fa-solid fa-diagram-project" aria-hidden="true"></i></div>
+        <h3 class="text-2xl font-semibold mb-3">AI Agents &amp; Αυτοματισμοί</h3>
+        <p class="text-gray-400 mb-6">Βελτιστοποιήστε τις ροές εργασίας, αυτοματοποιήστε επαναλαμβανόμενες εργασίες και ενσωματώστε έξυπνους βοηθούς AI στην καθημερινή λειτουργία σας.</p>
+        <a href="/ai-automation/" class="mt-auto text-cyan-400 font-semibold hover:text-purple-400 transition">Δείτε τους αυτοματισμούς →</a>
+      </div>
+      <div class="bg-zinc-950 border border-purple-500/20 p-8 rounded-3xl hover:border-purple-500 transition group flex flex-col">
+        <div class="bg-gradient-to-br from-cyan-400 to-purple-600 w-14 h-14 rounded-2xl flex items-center justify-center mb-6 text-2xl text-black"><i class="fa-solid fa-users" aria-hidden="true"></i></div>
+        <h3 class="text-2xl font-semibold mb-3">Εταιρική Εκπαίδευση AI</h3>
+        <p class="text-gray-400 mb-6">Ενδυναμώστε τις ομάδες σας με εξατομικευμένη, πρακτική εκπαίδευση AI πάνω στις πραγματικές εργασίες τους. Διαδικτυακά ή στον χώρο σας.</p>
+        <a href="/corporate-training/" class="mt-auto text-cyan-400 font-semibold hover:text-purple-400 transition">Δείτε την εταιρική εκπαίδευση →</a>
+      </div>
+      <div class="bg-zinc-950 border border-purple-500/20 p-8 rounded-3xl hover:border-purple-500 transition group flex flex-col">
+        <div class="bg-gradient-to-br from-cyan-400 to-purple-600 w-14 h-14 rounded-2xl flex items-center justify-center mb-6 text-2xl text-black"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i></div>
+        <h3 class="text-2xl font-semibold mb-3">Ατομική Εκπαίδευση AI</h3>
+        <p class="text-gray-400 mb-6">Εξατομικευμένη εκπαίδευση AI με βάση το επάγγελμα, την εμπειρία, τις ανάγκες και τους στόχους σας.</p>
+        <a href="/private-training/" class="mt-auto text-cyan-400 font-semibold hover:text-purple-400 transition">Δείτε την ατομική εκπαίδευση →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Αξιολογήσεις -->
+  <section id="testimonials" class="py-24 px-6 max-w-6xl mx-auto scroll-mt-24">
+    <p class="text-cyan-400 text-sm font-semibold tracking-widest text-center uppercase mb-4">Αξιολογήσεις Πελατών</p>
+    <h2 class="text-4xl font-bold text-center mb-4">Τι λένε οι πελάτες μου</h2>
+    <p class="text-gray-400 text-lg text-center mb-12">Πραγματικές εμπειρίες. Πρακτική μάθηση. Ουσιαστικά αποτελέσματα.</p>
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+      <figure class="bg-zinc-950 border border-purple-500/20 p-8 rounded-3xl hover:border-purple-500 transition flex flex-col">
+        <i class="fa-solid fa-quote-left text-cyan-400 text-3xl mb-6" aria-hidden="true"></i>
+        <blockquote lang="el" class="text-gray-300 italic leading-relaxed mb-6">«Πολύ ενδιαφέρον και δομημένο σεμινάριο. Παρόλο που οι συμμετέχοντες είχαμε διαφορετικό επίπεδο εξοικείωσης με τα LLMs, η Lilly Liama κάλυψε πλήρως όλους τους συμμετέχοντες. Εξαιρετική παρουσίαση σύνθετων εννοιών με απλό και κατανοητό τρόπο, δίνοντας έμφαση στα πρακτικά εργαλεία.»</blockquote>
+        <figcaption class="mt-auto border-t border-purple-500/20 pt-5">
+          <p class="font-semibold text-lg">Lampros Davis</p>
+          <p class="text-gray-400 text-sm mt-1">Sales Manager — WOLF GmbH Greece-Cyprus</p>
+          <p class="text-cyan-400 text-sm mt-3">Learn AI with Lilly</p>
+        </figcaption>
+      </figure>
+      <figure class="bg-zinc-950 border border-purple-500/20 p-8 rounded-3xl hover:border-purple-500 transition flex flex-col">
+        <i class="fa-solid fa-quote-left text-cyan-400 text-3xl mb-6" aria-hidden="true"></i>
+        <blockquote lang="el" class="text-gray-300 italic leading-relaxed mb-6">«Ένα ιδιαιτέρως χρήσιμο σεμινάριο και κατανοητό για άτομα που θέλουν να ξεκινήσουν την ενασχόλησή τους με το AI αλλά και για πιο προχωρημένους που αναζητούν βελτιώσεις των γνώσεών τους.»</blockquote>
+        <figcaption class="mt-auto border-t border-purple-500/20 pt-5">
+          <p class="font-semibold text-lg">Αγγελική Στρατάκη</p>
+          <p class="text-gray-400 text-sm mt-1">Chief Financial Officer — Live &amp; Travel Greece</p>
+          <p class="text-cyan-400 text-sm mt-3">Learn AI with Lilly</p>
+        </figcaption>
+      </figure>
+      <figure class="bg-zinc-950 border border-purple-500/20 p-8 rounded-3xl hover:border-purple-500 transition flex flex-col">
+        <i class="fa-solid fa-quote-left text-cyan-400 text-3xl mb-6" aria-hidden="true"></i>
+        <blockquote lang="el" class="text-gray-300 italic leading-relaxed mb-6">«Ήταν μια πολύ όμορφη εμπειρία που μας έδωσε την ευκαιρία να γνωρίσουμε καλύτερα τις δυνατότητες της τεχνητής νοημοσύνης και την αξιοποίησή της στην καθημερινότητά μας. Θερμά συγχαρητήρια για την πρωτοβουλία και την άψογη διοργάνωση!»</blockquote>
+        <figcaption class="mt-auto border-t border-purple-500/20 pt-5">
+          <p class="font-semibold text-lg">Σωκράτης Καμινάρας</p>
+          <p class="text-cyan-400 text-sm mt-3">Learn AI with Lilly</p>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Σχετικά Section -->
+  <section id="about" class="py-24 px-6 bg-zinc-950">
+    <div class="max-w-6xl mx-auto">
+      <div class="grid md:grid-cols-2 gap-12 items-center">
+        <!-- Photo -->
+        <div class="flex justify-center">
+          <img src="/Lilly-9.jpg" 
+               alt="Lilly Liama — Σύμβουλος ψηφιακού μετασχηματισμού με AI" 
+               class="w-full max-w-md rounded-3xl shadow-2xl border border-purple-500/30">
+        </div>
+
+        <!-- Content -->
+        <div>
+          <h2 class="text-5xl font-bold mb-6">Σχετικά με τη Lilly Liama</h2>
+          <p class="text-xl text-purple-300 mb-8">
+           Σύμβουλος Επιχειρήσεων &amp; Εκπαιδεύτρια AI
+          </p>
+          <div class="prose prose-invert max-w-none text-gray-300 space-y-6">
+            <p>Για περισσότερες από δύο δεκαετίες δραστηριοποιούμαι στον χώρο της τεχνολογίας, της στρατηγικής και του επιχειρηματικού μετασχηματισμού. Σήμερα βοηθώ οργανισμούς να ξεπεράσουν τον ενθουσιασμό γύρω από το AI, να εντοπίσουν ευκαιρίες υψηλής αξίας, να ανασχεδιάσουν επιχειρηματικές διαδικασίες και να εφοδιάσουν τις ομάδες τους με τις δεξιότητες που χρειάζονται για να εργαστούν με αυτοπεποίθηση δίπλα στην τεχνητή νοημοσύνη.</p>
+            <p>Με ακαδημαϊκό υπόβαθρο στα Μαθηματικά και την Πληροφορική και επαγγελματικές πιστοποιήσεις στο AI, το Blockchain και το Business Coaching, συνδυάζω την τεχνική εξειδίκευση με την πρακτική επιχειρηματική εμπειρία.</p>
+            <h3 class="text-2xl font-semibold mt-8">Γιατί να συνεργαστείτε μαζί μου;</h3>
+            <ul class="list-disc pl-6 space-y-3 text-gray-400">
+              <li><strong class="text-white">Ως σύμβουλος:</strong> Σας βοηθώ να ανασχεδιάσετε επιχειρηματικές διαδικασίες, να αναπτύξετε έξυπνα μοντέλα λειτουργίας και να επιτύχετε μετρήσιμη επιχειρηματική ανάπτυξη.</li>
+              <li><strong class="text-white">Ως εκπαιδεύτρια:</strong> Γεφυρώνω το χάσμα ανάμεσα στις αναδυόμενες τεχνολογίες και την καθημερινή πρακτική. Μέσα από το εκπαιδευτικό περιεχόμενό μου στο TikTok και το Instagram, μετατρέπω σύνθετες έννοιες AI σε πρακτικές γνώσεις που οι επαγγελματίες μπορούν να εφαρμόσουν άμεσα.</li>
+            </ul>
+            <p class="text-purple-300">Κάνω το AI πρακτικό, κατανοητό και χρήσιμο για κάθε επιχείρηση.</p>
+            <a href="#experience" class="inline-block text-cyan-400 font-semibold hover:text-purple-400 transition">Δείτε την επαγγελματική μου εμπειρία →</a>
+          </div>
+
+          <a href="mailto:hello@lillyliama.ai" 
+             class="inline-block mt-10 bg-gradient-to-r from-cyan-400 to-purple-600 text-black font-semibold px-8 py-4 rounded-2xl hover:scale-105 transition">
+            Ας επικοινωνήσουμε
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- Professional Experience -->
+  <section id="experience" class="py-24 px-6 max-w-6xl mx-auto scroll-mt-24">
+    <p class="text-cyan-400 text-sm font-semibold tracking-widest text-center uppercase mb-4">Εμπειρία &amp; Εξειδίκευση</p>
+    <h2 class="text-4xl font-bold text-center mb-6">Διεθνής εμπειρία. Πρακτική εξειδίκευση στο AI.</h2>
+    <p class="text-gray-400 text-lg text-center max-w-3xl mx-auto mb-12">Πριν ξεκινήσω τη δική μου συμβουλευτική δραστηριότητα, εργάστηκα για 14 χρόνια στη Deloitte και την Arthur Andersen, παρέχοντας συμβουλευτικές υπηρεσίες σε πολυεθνικούς οργανισμούς και κρατικούς φορείς στην Ευρώπη, τη Μέση Ανατολή και την Ασία.</p>
+    <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6 mb-16">
+      <div class="bg-zinc-950 border border-purple-500/20 rounded-3xl p-4 md:p-6 text-center flex flex-col justify-center">
+        <p class="text-cyan-400 text-2xl md:text-3xl font-bold mb-3 break-words">20+</p>
+        <p class="text-gray-300 text-sm md:text-base">Χρόνια στην τεχνολογία και τη συμβουλευτική</p>
+      </div>
+      <div class="bg-zinc-950 border border-purple-500/20 rounded-3xl p-4 md:p-6 text-center flex flex-col justify-center">
+        <p class="text-cyan-400 text-2xl md:text-3xl font-bold mb-3 break-words">14</p>
+        <p class="text-gray-300 text-sm md:text-base">Χρόνια στη Deloitte &amp; Arthur Andersen</p>
+      </div>
+      <div class="bg-zinc-950 border border-purple-500/20 rounded-3xl p-4 md:p-6 text-center flex flex-col justify-center">
+        <p class="text-cyan-400 text-2xl md:text-3xl font-bold mb-3 break-words">Διεθνής</p>
+        <p class="text-gray-300 text-sm md:text-base">Ηνωμένο Βασίλειο, Μέση Ανατολή &amp; Ασία</p>
+      </div>
+      <div class="bg-zinc-950 border border-purple-500/20 rounded-3xl p-4 md:p-6 text-center flex flex-col justify-center">
+        <p class="text-cyan-400 text-2xl md:text-3xl font-bold mb-3 break-words">MSc</p>
+        <p class="text-gray-300 text-sm md:text-base">Πληροφορική — Πανεπιστήμιο του Bristol</p>
+      </div>
+    </div>
+    <h3 class="text-2xl md:text-3xl font-bold text-center mb-4">Επιλεγμένα διεθνή έργα</h3>
+    <p class="text-gray-400 text-center mb-8">Επιλεγμένα προγράμματα τεχνολογίας και μετασχηματισμού στα οποία έχω συμβάλει στη διάρκεια της καριέρας μου.</p>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div class="bg-zinc-950 border border-purple-500/20 rounded-3xl p-6 text-center hover:border-purple-500 transition flex flex-col justify-center">
+        <p class="text-white text-lg font-semibold">BSkyB</p>
+      </div>
+      <div class="bg-zinc-950 border border-purple-500/20 rounded-3xl p-6 text-center hover:border-purple-500 transition flex flex-col justify-center">
+        <p class="text-white text-lg font-semibold">Oyster Card — Μετρό Λονδίνου</p>
+      </div>
+      <div class="bg-zinc-950 border border-purple-500/20 rounded-3xl p-6 text-center hover:border-purple-500 transition flex flex-col justify-center">
+        <p class="text-white text-lg font-semibold">Ολυμπιακοί Αγώνες Λονδίνο 2012</p>
+      </div>
+      <div class="bg-zinc-950 border border-purple-500/20 rounded-3xl p-6 text-center hover:border-purple-500 transition flex flex-col justify-center">
+        <p class="text-white text-lg font-semibold">Ολυμπιακοί Αγώνες Νέων Σιγκαπούρη 2010</p>
+      </div>
+      <div class="bg-zinc-950 border border-purple-500/20 rounded-3xl p-6 text-center hover:border-purple-500 transition flex flex-col justify-center">
+        <p class="text-white text-lg font-semibold">Υπουργείο Οικονομικών Ντουμπάι — Εφαρμογή ΦΠΑ στις χώρες του GCC</p>
+        <p class="text-gray-400 text-sm mt-2">Στρατηγική IT &amp; Μοντέλο Λειτουργίας</p>
+      </div>
+      <div class="bg-zinc-950 border border-purple-500/20 rounded-3xl p-6 text-center hover:border-purple-500 transition flex flex-col justify-center">
+        <p class="text-white text-lg font-semibold">Παγκόσμιο Κύπελλο FIFA Κατάρ 2022</p>
+        <p class="text-gray-400 text-sm mt-2">Οργανωτική Επιτροπή</p>
+      </div>
+    </div>
+    <p class="text-gray-300 text-lg text-center max-w-3xl mx-auto mt-12">Αξιοποιώ τη διεθνή συμβουλευτική εμπειρία και την τεχνογνωσία εταιρικών συστημάτων για την πρακτική υιοθέτηση του AI.</p>
+  </section>
+
+  <!-- CTA -->
+  
+<section id="contact" class="py-24 bg-zinc-950 text-center">
+  <div class="max-w-3xl mx-auto px-6">
+
+    <h2 class="text-5xl font-bold mb-6">
+      Ας δούμε πώς το AI μπορεί να μεταμορφώσει την επιχείρησή σας
+    </h2>
+
+    <p class="text-xl text-gray-400 mb-12">
+      Είτε εξερευνάτε το AI για πρώτη φορά είτε επιδιώκετε να επεκτείνετε υπάρχουσες πρωτοβουλίες, θα χαρώ να συζητήσουμε πώς μπορώ να βοηθήσω τον οργανισμό σας να επιτύχει μετρήσιμα αποτελέσματα.
+    </p>
+
+    <!-- Call to Action -->
+    <a href="https://calendly.com/evangelialiama/30min"
+      class="inline-block bg-gradient-to-r from-cyan-400 to-purple-600 text-white px-12 py-5 rounded-2xl text-xl font-semibold hover:scale-105 transition duration-300 shadow-lg">
+      Κλείστε μια δωρεάν 15λεπτη συνάντηση γνωριμίας
+    </a>
+
+    <!-- Επικοινωνία Details -->
+    <div class="mt-16 border-t border-zinc-800 pt-10 space-y-4 text-lg text-gray-300">
+
+      <p>
+        📧
+        <a href="mailto:lillyliama.ai@gmail.com"
+           class="hover:text-cyan-400 transition">
+          lillyliama.ai@gmail.com
+        </a>
+      </p>
+
+      <p>
+        🌍 Αθήνα, Ελλάδα • Συνεργασίες σε όλο τον κόσμο
+      </p>
+
+      
+        <div class="flex justify-center gap-6 mt-6 text-3xl">
+
+          <a href="https://www.linkedin.com/in/evangelia-liama-6786b4"
+             target="_blank"
+             class="text-gray-400 hover:text-cyan-400 transition">
+            <i class="fab fa-linkedin"></i>
+          </a>
+        
+          <a href="https://youtube.com/@lillyliama"
+             target="_blank"
+             class="text-gray-400 hover:text-cyan-400 transition">
+            <i class="fab fa-youtube"></i>
+          </a>
+        
+          <a href="https://www.tiktok.com/@evangelialiama"
+             target="_blank"
+             class="text-gray-400 hover:text-cyan-400 transition">
+            <i class="fab fa-tiktok"></i>
+          </a>
+        
+          <a href="https://instagram.com/lillyliama"
+             target="_blank"
+             class="text-gray-400 hover:text-cyan-400 transition">
+            <i class="fab fa-instagram"></i>
+          </a>
+        
+        </div>
+      
+
+
+    </div>
+
+  </div>
+</section>
+  <footer class="py-12 text-center border-t border-purple-900/30 text-gray-500 text-sm">
+    <p>© 2026 LillyLiama.ai • Με επιφύλαξη παντός δικαιώματος</p>
+    <p class="mt-2">lillyliama.ai@gmail.com</p>
+  </footer>
+  <script>
+    document.querySelectorAll('[data-language]').forEach(link => link.addEventListener('click', () => {
+      try { localStorage.setItem('lilly-language', link.dataset.language); } catch (e) {}
+      if (location.hash) link.href = link.getAttribute('href').split('#')[0] + location.hash;
+    }));
+    try { if (!localStorage.getItem('lilly-language')) localStorage.setItem('lilly-language', document.documentElement.lang); } catch (e) {}
+  </script>
+</body>
+</html>
