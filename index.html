@@ -18,16 +18,20 @@
       -webkit-text-fill-color: transparent;
     }
   </style>
+  <link rel="canonical" href="https://lillyliama.ai/">
+  <link rel="alternate" hreflang="en" href="https://lillyliama.ai/">
+  <link rel="alternate" hreflang="el" href="https://lillyliama.ai/el/">
+  <link rel="alternate" hreflang="x-default" href="https://lillyliama.ai/">
 </head>
 <body class="bg-black text-white overflow-x-hidden">
   <!-- Navigation -->
   <nav class="fixed top-0 w-full z-50 bg-black/80 backdrop-blur-md border-b border-purple-500/20">
-    <div class="max-w-6xl mx-auto px-6 py-5 flex justify-between items-center">
+    <div class="max-w-6xl mx-auto px-3 sm:px-6 py-5 flex justify-between items-center">
       <div class="flex items-center gap-3">
         <img src="logo.png" alt="LillyLiama.ai" class="h-10 w-auto">
-        <span class="text-2xl font-bold logo-gradient">LillyLiama.ai</span>
+        <span class="text-lg sm:text-2xl font-bold logo-gradient">LillyLiama.ai</span>
       </div>
-      <div class="hidden xl:flex items-center gap-5 text-sm uppercase tracking-widest">
+      <div class="hidden 2xl:flex items-center gap-4 text-sm uppercase tracking-widest">
         <details id="desktop-services" class="relative">
           <summary class="cursor-pointer list-none hover:text-purple-400 transition flex items-center gap-2">Services <span aria-hidden="true">⌄</span></summary>
           <div class="absolute left-0 top-full mt-4 w-72 rounded-2xl bg-zinc-950 border border-purple-500/30 shadow-xl p-4 flex flex-col gap-4 normal-case tracking-normal">
@@ -43,11 +47,13 @@
         <a href="#about" class="hover:text-purple-400 transition">About</a>
         <a href="#contact" class="hover:text-purple-400 transition">Contact</a>
       </div>
-      <button id="mobile-menu-toggle" type="button" class="xl:hidden shrink-0 p-3 text-white hover:text-purple-400 transition" aria-label="Toggle navigation" aria-expanded="false" aria-controls="mobile-menu">
+      <div class="flex items-center gap-2 md:gap-4 ml-3 shrink-0"><div class="flex items-center gap-2 text-xs font-semibold tracking-normal shrink-0" aria-label="Language"><a href="/" lang="en" hreflang="en" aria-current="page" class="text-cyan-400" data-language="en">EN</a><span class="text-gray-500">|</span><a href="/el/" lang="el" hreflang="el" class="text-gray-300 hover:text-cyan-400" data-language="el">GR</a></div>
+      <button id="mobile-menu-toggle" type="button" class="2xl:hidden shrink-0 p-3 text-white hover:text-purple-400 transition" aria-label="Toggle navigation" aria-expanded="false" aria-controls="mobile-menu">
         <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
       </button>
+      </div>
     </div>
-    <div id="mobile-menu" hidden style="display:none;max-height:calc(100dvh - 80px)" class="xl:hidden border-t border-purple-500/20 bg-black/95 px-6 py-5 flex-col gap-5 text-sm uppercase tracking-widest overflow-y-auto">
+    <div id="mobile-menu" hidden style="display:none;max-height:calc(100dvh - 80px)" class="2xl:hidden border-t border-purple-500/20 bg-black/95 px-6 py-5 flex-col gap-5 text-sm uppercase tracking-widest overflow-y-auto">
         <details id="mobile-services">
           <summary class="cursor-pointer list-none flex items-center justify-between hover:text-purple-400 transition py-2">Services <span aria-hidden="true">⌄</span></summary>
           <div class="mt-2 pl-4 border-l border-purple-500/30 flex flex-col gap-3 normal-case tracking-normal">
@@ -87,7 +93,7 @@
         if (!services.contains(e.target)) services.open = false;
         if (!menu.contains(e.target) && !toggle.contains(e.target)) closeMobile();
       });
-      window.matchMedia('(min-width: 1280px)').addEventListener('change', closeMobile);
+      window.matchMedia('(min-width: 1536px)').addEventListener('change', closeMobile);
       document.addEventListener('keydown', e => {
         if (e.key === 'Escape') {
           if (!menu.hidden) { closeMobile(); toggle.focus(); }
@@ -387,5 +393,12 @@
     <p>© 2026 LillyLiama.ai • All Rights Reserved</p>
     <p class="mt-2">lillyliama.ai@gmail.com</p>
   </footer>
+  <script>
+    document.querySelectorAll('[data-language]').forEach(link => link.addEventListener('click', () => {
+      try { localStorage.setItem('lilly-language', link.dataset.language); } catch (e) {}
+      if (location.hash) link.href = link.getAttribute('href').split('#')[0] + location.hash;
+    }));
+    try { if (!localStorage.getItem('lilly-language')) localStorage.setItem('lilly-language', document.documentElement.lang); } catch (e) {}
+  </script>
 </body>
 </html>
