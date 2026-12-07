@@ -27,14 +27,60 @@
         <img src="logo.png" alt="LillyLiama.ai" class="h-10 w-auto">
         <span class="text-2xl font-bold logo-gradient">LillyLiama.ai</span>
       </div>
-      <div class="hidden md:flex gap-8 text-sm uppercase tracking-widest">
-        <a href="#services" class="hover:text-purple-400 transition">Services</a>
+      <div class="hidden lg:flex items-center gap-6 text-sm uppercase tracking-widest">
+        <details id="desktop-services" class="relative">
+          <summary class="cursor-pointer list-none hover:text-purple-400 transition flex items-center gap-2">Services <span aria-hidden="true">⌄</span></summary>
+          <div class="absolute left-0 top-full mt-4 w-72 rounded-2xl bg-zinc-950 border border-purple-500/30 shadow-xl p-4 flex flex-col gap-4 normal-case tracking-normal">
+            <a href="#services" class="hover:text-purple-400 transition">AI Consulting &amp; Strategy</a>
+            <a href="#services" class="hover:text-purple-400 transition">AI Agents &amp; Automation</a>
+            <a href="#contact" class="hover:text-purple-400 transition">Corporate AI Training</a>
+            <a href="#contact" class="hover:text-purple-400 transition">One-to-One AI Training</a>
+          </div>
+        </details>
+        <a href="#contact" class="hover:text-purple-400 transition">Corporate Training</a>
+        <a href="/learn-ai/" class="text-cyan-400 hover:text-purple-400 transition">AI Seminars</a>
         <a href="#about" class="hover:text-purple-400 transition">About</a>
-        <a href="/learn-ai/" class="text-cyan-400 hover:text-purple-400 transition">AI Seminar</a>
         <a href="#contact" class="hover:text-purple-400 transition">Contact</a>
       </div>
+      <button id="mobile-menu-toggle" type="button" class="lg:hidden p-2 text-white hover:text-purple-400 transition" aria-label="Toggle navigation" aria-expanded="false" aria-controls="mobile-menu">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+    <div id="mobile-menu" class="hidden lg:hidden border-t border-purple-500/20 bg-black/95 px-6 py-5 flex flex-col gap-5 text-sm uppercase tracking-widest">
+        <a href="#services" class="hover:text-purple-400 transition">Services</a>
+        <a href="#contact" class="hover:text-purple-400 transition">Corporate Training</a>
+        <a href="/learn-ai/" class="text-cyan-400 hover:text-purple-400 transition">AI Seminars</a>
+        <a href="#about" class="hover:text-purple-400 transition">About</a>
+        <a href="#contact" class="hover:text-purple-400 transition">Contact</a>
     </div>
   </nav>
+  <script>
+    (() => {
+      const toggle = document.getElementById('mobile-menu-toggle');
+      const menu = document.getElementById('mobile-menu');
+      const services = document.getElementById('desktop-services');
+      function closeMobile() {
+        menu.classList.add('hidden');
+        toggle.setAttribute('aria-expanded', 'false');
+      }
+      toggle.addEventListener('click', () => {
+        const open = menu.classList.toggle('hidden') === false;
+        toggle.setAttribute('aria-expanded', String(open));
+      });
+      menu.querySelectorAll('a').forEach(a => a.addEventListener('click', closeMobile));
+      services.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { services.open = false; }));
+      document.addEventListener('click', e => {
+        if (!services.contains(e.target)) services.open = false;
+        if (!menu.contains(e.target) && !toggle.contains(e.target)) closeMobile();
+      });
+      document.addEventListener('keydown', e => {
+        if (e.key === 'Escape') {
+          if (!menu.classList.contains('hidden')) { closeMobile(); toggle.focus(); }
+          if (services.open) { services.open = false; services.querySelector('summary').focus(); }
+        }
+      });
+    })();
+  </script>
 
   <!-- Hero -->
   <section class="hero-bg flex items-center justify-center text-center px-6 pt-32 pb-12">
