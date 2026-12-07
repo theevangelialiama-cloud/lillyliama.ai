@@ -19,16 +19,16 @@
       -webkit-text-fill-color: transparent;
     }
   </style>
-</head>
+<link rel="canonical" href="https://lillyliama.ai/corporate-training/"><link rel="alternate" hreflang="en" href="https://lillyliama.ai/corporate-training/"><link rel="alternate" hreflang="el" href="https://lillyliama.ai/el/corporate-training/"></head>
 <body class="bg-black text-white overflow-x-hidden">
   <!-- Navigation -->
   <nav class="fixed top-0 w-full z-50 bg-black/80 backdrop-blur-md border-b border-purple-500/20">
-    <div class="max-w-6xl mx-auto px-6 py-5 flex justify-between items-center">
+    <div class="max-w-6xl mx-auto px-3 sm:px-6 py-5 flex justify-between items-center">
       <a href="/" class="flex items-center gap-3" aria-label="LillyLiama.ai home">
         <img src="/logo.png" alt="LillyLiama.ai" class="h-10 w-auto">
-        <span class="text-2xl font-bold logo-gradient">LillyLiama.ai</span>
+        <span class="text-lg sm:text-2xl font-bold logo-gradient">LillyLiama.ai</span>
       </a>
-      <div class="hidden lg:flex items-center gap-6 text-sm uppercase tracking-widest">
+      <div class="hidden 2xl:flex items-center gap-4 text-sm uppercase tracking-widest">
         <details id="desktop-services" class="relative">
           <summary class="cursor-pointer list-none hover:text-purple-400 transition flex items-center gap-2">Services <span aria-hidden="true">⌄</span></summary>
           <div class="absolute left-0 top-full mt-4 w-72 rounded-2xl bg-zinc-950 border border-purple-500/30 shadow-xl p-4 flex flex-col gap-4 normal-case tracking-normal">
@@ -43,11 +43,13 @@
         <a href="/#about" class="hover:text-purple-400 transition">About</a>
         <a href="/#contact" class="hover:text-purple-400 transition">Contact</a>
       </div>
-      <button id="mobile-menu-toggle" type="button" class="lg:hidden shrink-0 p-3 text-white hover:text-purple-400 transition" aria-label="Toggle navigation" aria-expanded="false" aria-controls="mobile-menu">
+      <div class="flex items-center shrink-0"><span style="display:inline-flex;gap:8px;align-items:center;font-size:12px;white-space:nowrap;margin-left:12px"><a lang="en" href="/corporate-training/" style="color:#22d3ee">EN</a><span>|</span><a lang="el" href="/el/corporate-training/" style="color:#d1d5db">GR</a></span>
+      <button id="mobile-menu-toggle" type="button" class="2xl:hidden shrink-0 p-3 text-white hover:text-purple-400 transition" aria-label="Toggle navigation" aria-expanded="false" aria-controls="mobile-menu">
         <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
       </button>
+      </div>
     </div>
-    <div id="mobile-menu" hidden style="display:none;max-height:calc(100dvh - 80px)" class="lg:hidden border-t border-purple-500/20 bg-black/95 px-6 py-5 flex-col gap-5 text-sm uppercase tracking-widest overflow-y-auto">
+    <div id="mobile-menu" hidden style="display:none;max-height:calc(100dvh - 80px)" class="2xl:hidden border-t border-purple-500/20 bg-black/95 px-6 py-5 flex-col gap-5 text-sm uppercase tracking-widest overflow-y-auto">
         <details id="mobile-services">
           <summary class="cursor-pointer list-none flex items-center justify-between hover:text-purple-400 transition py-2">Services <span aria-hidden="true">⌄</span></summary>
           <div class="mt-2 pl-4 border-l border-purple-500/30 flex flex-col gap-3 normal-case tracking-normal">
@@ -86,7 +88,7 @@
         if (!services.contains(e.target)) services.open = false;
         if (!menu.contains(e.target) && !toggle.contains(e.target)) closeMobile();
       });
-      window.matchMedia('(min-width: 1024px)').addEventListener('change', closeMobile);
+      window.matchMedia('(min-width: 1536px)').addEventListener('change', closeMobile);
       document.addEventListener('keydown', e => {
         if (e.key === 'Escape') {
           if (!menu.hidden) { closeMobile(); toggle.focus(); }
