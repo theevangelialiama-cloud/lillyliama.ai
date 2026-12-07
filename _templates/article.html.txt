@@ -1,0 +1,48 @@
+---
+# Copy this file into a new article folder, then convert the front matter and body to the HTML skeleton below.
+# Publish both language versions together; add them to the article list only after review.
+---
+<!DOCTYPE html>
+<html lang="LANGUAGE_CODE">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ARTICLE_TITLE | LillyLiama.ai</title>
+  <meta name="description" content="ARTICLE_DESCRIPTION">
+  <link rel="canonical" href="CANONICAL_URL">
+  <link rel="alternate" hreflang="en" href="ENGLISH_ARTICLE_URL">
+  <link rel="alternate" hreflang="el" href="GREEK_ARTICLE_URL">
+  <link rel="icon" href="/favicon.png">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>body{font-family:Inter,system-ui,sans-serif}.logo-gradient{background:linear-gradient(90deg,#00f0ff,#8b5cf6);-webkit-background-clip:text;-webkit-text-fill-color:transparent}.article-body h2{font-size:1.6rem;font-weight:700;margin:2rem 0 1rem;color:#fff}.article-body p{margin:1rem 0}.article-body ul{list-style:disc;padding-left:1.5rem;margin:1rem 0}.article-body a{color:#22d3ee;text-decoration:underline}a:focus-visible{outline:2px solid #22d3ee;outline-offset:3px}</style>
+</head>
+<body class="bg-black text-white">
+  <nav class="sticky top-0 z-50 bg-black/95 border-b border-purple-500/20"><div class="max-w-6xl mx-auto px-4 py-5 flex flex-wrap items-center justify-between gap-4"><a href="LOCAL_HOME_URL" class="flex items-center gap-3"><img src="/logo.png" alt="LillyLiama.ai" class="h-10 w-auto"><span class="text-xl font-bold logo-gradient">LillyLiama.ai</span></a><div class="flex gap-3 text-sm"><a href="ENGLISH_ARTICLE_URL" lang="en">EN</a><span>|</span><a href="GREEK_ARTICLE_URL" lang="el">GR</a></div></div></nav>
+  <main class="max-w-3xl mx-auto px-6 py-12 md:py-20">
+    <a class="text-cyan-400" href="LOCAL_INSIGHTS_URL">BACK_TO_INSIGHTS_LABEL</a>
+    <article>
+      <header class="mt-10 border-b border-purple-500/20 pb-8">
+        <p class="text-cyan-400 uppercase tracking-widest text-sm font-semibold">ARTICLE_CATEGORY</p>
+        <h1 class="text-4xl md:text-5xl font-bold mt-4 mb-5">ARTICLE_TITLE</h1>
+        <p class="text-xl text-gray-300">ARTICLE_SUMMARY</p>
+        <p class="text-gray-400 text-sm mt-5">Lilly Liama · <time datetime="YYYY-MM-DD">DISPLAY_DATE</time></p>
+      </header>
+      <div class="article-body text-gray-300 text-lg leading-relaxed">
+        <h2>FIRST_SECTION_HEADING</h2>
+        <p>ARTICLE_PARAGRAPH</p>
+        <h2>SECOND_SECTION_HEADING</h2>
+        <p>ARTICLE_PARAGRAPH</p>
+        <h2>KEY_TAKEAWAYS_HEADING</h2>
+        <ul><li>TAKEAWAY</li></ul>
+        <h2>SOURCES_HEADING</h2>
+        <ul><li><a href="VERIFIED_SOURCE_URL">SOURCE_TITLE</a></li></ul>
+      </div>
+    </article>
+    <aside class="mt-12 p-8 rounded-3xl border border-purple-500/30 bg-zinc-950 text-center">
+      <h2 class="text-2xl font-bold">CALL_TO_ACTION_HEADING</h2>
+      <p class="text-gray-300 mt-3">CALL_TO_ACTION_TEXT</p>
+      <a href="https://calendly.com/evangelialiama/30min" class="inline-block mt-6 bg-gradient-to-r from-cyan-400 to-purple-600 text-white font-semibold px-8 py-4 rounded-2xl">BOOKING_LABEL</a>
+    </aside>
+  </main>
+  <footer class="py-12 text-center border-t border-purple-900/30 text-gray-500 text-sm">© 2026 LillyLiama.ai</footer>
+</body></html>
