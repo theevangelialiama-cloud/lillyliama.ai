@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /dokimastiki_selida_Demo_2.html
+Disallow: /_templates/
+Sitemap: https://lillyliama.ai/sitemap.xml
