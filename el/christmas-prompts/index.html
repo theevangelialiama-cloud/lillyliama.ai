@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>20 Christmas AI Prompts για το ChatGPT | Learn AI with Lilly</title>
+
+  <meta name="description" content="Διάλεξε ένα από τα 20 δωρεάν prompts για το ChatGPT και φτιάξε χριστουγεννιάτικα πορτρέτα, στολίδια και κάρτες με τη φωτογραφία σου.">
+
+  <style>
+    :root {
+      --bg: #06111f;
+      --bg2: #0b1b2e;
+      --card: rgba(15, 31, 51, 0.92);
+      --card2: rgba(20, 39, 64, 0.94);
+      --text: #f6f8fc;
+      --muted: #aebed0;
+      --cyan: #2bd6ff;
+      --purple: #9a67ff;
+      --border: rgba(255,255,255,0.10);
+      --success: #8ef0b3;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at 10% 10%, rgba(43,214,255,0.13), transparent 28%),
+        radial-gradient(circle at 90% 5%, rgba(154,103,255,0.18), transparent 30%),
+        linear-gradient(180deg, #06111f 0%, #081625 55%, #06111f 100%);
+      min-height: 100vh;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    .container {
+      width: min(1100px, calc(100% - 32px));
+      margin: 0 auto;
+    }
+
+    header {
+      padding: 26px 0;
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(6,17,31,0.86);
+      backdrop-filter: blur(14px);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .logo {
+      font-weight: 800;
+      font-size: 19px;
+      text-decoration: none;
+      letter-spacing: .2px;
+    }
+
+    .logo span {
+      background: linear-gradient(90deg, var(--cyan), var(--purple));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .nav-link {
+      text-decoration: none;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    .hero {
+      padding: 78px 0 58px;
+      text-align: center;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      padding: 8px 13px;
+      border-radius: 999px;
+      border: 1px solid rgba(43,214,255,0.22);
+      background: rgba(43,214,255,0.07);
+      color: #c9f5ff;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: .4px;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      margin: 0 auto 20px;
+      max-width: 850px;
+      font-size: clamp(42px, 8vw, 78px);
+      line-height: .98;
+      letter-spacing: -2.5px;
+    }
+
+    .gradient {
+      background: linear-gradient(90deg, var(--cyan), var(--purple));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero p {
+      max-width: 720px;
+      margin: 0 auto;
+      font-size: clamp(17px, 2.4vw, 21px);
+      line-height: 1.6;
+      color: var(--muted);
+    }
+
+    .how-to {
+      margin: 34px auto 0;
+      max-width: 760px;
+      padding: 18px 22px;
+      border-radius: 18px;
+      border: 1px solid var(--border);
+      background: rgba(255,255,255,0.035);
+      color: #dce7f4;
+      line-height: 1.55;
+    }
+
+    .how-to strong {
+      color: white;
+    }
+
+    .categories {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 30px;
+    }
+
+    .category-link {
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 700;
+      padding: 10px 15px;
+      border-radius: 999px;
+      color: #dbe9f8;
+      border: 1px solid var(--border);
+      background: rgba(255,255,255,0.04);
+      transition: .2s ease;
+    }
+
+    .category-link:hover {
+      border-color: rgba(43,214,255,.4);
+      transform: translateY(-1px);
+    }
+
+    section {
+      padding: 34px 0 22px;
+      scroll-margin-top: 90px;
+    }
+
+    .section-heading {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 18px;
+      margin-bottom: 20px;
+    }
+
+    .section-heading h2 {
+      margin: 0;
+      font-size: clamp(26px, 4vw, 38px);
+    }
+
+    .section-heading p {
+      margin: 5px 0 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .number {
+      font-size: 13px;
+      color: var(--muted);
+      white-space: nowrap;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .code-card {
+      padding: 20px;
+      border-radius: 20px;
+      background: linear-gradient(180deg, var(--card2), var(--card));
+      border: 1px solid var(--border);
+      box-shadow: 0 10px 35px rgba(0,0,0,.18);
+      transition: transform .18s ease, border-color .18s ease;
+    }
+
+    .code-card:hover {
+      transform: translateY(-2px);
+      border-color: rgba(43,214,255,0.22);
+    }
+
+    .code-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      margin-bottom: 13px;
+    }
+
+    code {
+      display: block;
+      font-family: "Courier New", Courier, monospace;
+      font-size: 15px;
+      font-weight: 700;
+      color: #d8f8ff;
+      overflow-wrap: anywhere;
+    }
+
+    .copy-btn {
+      flex: 0 0 auto;
+      border: 0;
+      cursor: pointer;
+      border-radius: 10px;
+      padding: 9px 12px;
+      font-size: 12px;
+      font-weight: 800;
+      color: #07111e;
+      background: linear-gradient(90deg, var(--cyan), var(--purple));
+      transition: transform .15s ease, opacity .15s ease;
+    }
+
+    .copy-btn:hover {
+      transform: translateY(-1px);
+    }
+
+    .copy-btn.copied {
+      background: var(--success);
+    }
+
+    .code-card p {
+      margin: 0;
+      color: var(--muted);
+      line-height: 1.55;
+      font-size: 15px;
+    }
+
+    .cta {
+      margin: 62px 0 22px;
+      padding: 42px 28px;
+      text-align: center;
+      border-radius: 26px;
+      background:
+        radial-gradient(circle at top right, rgba(154,103,255,.18), transparent 40%),
+        radial-gradient(circle at bottom left, rgba(43,214,255,.16), transparent 40%),
+        rgba(255,255,255,.035);
+      border: 1px solid var(--border);
+    }
+
+    .cta h2 {
+      margin: 0 0 14px;
+      font-size: clamp(28px, 5vw, 46px);
+    }
+
+    .cta p {
+      max-width: 670px;
+      margin: 0 auto 24px;
+      line-height: 1.6;
+      color: var(--muted);
+    }
+
+    .button {
+      display: inline-block;
+      text-decoration: none;
+      padding: 15px 24px;
+      border-radius: 13px;
+      font-weight: 800;
+      color: #07111e;
+      background: linear-gradient(90deg, var(--cyan), var(--purple));
+    }
+
+    footer {
+      text-align: center;
+      color: #72839a;
+      padding: 26px 0 42px;
+      font-size: 13px;
+    }
+
+    .disclaimer {
+      max-width: 780px;
+      margin: 38px auto 0;
+      font-size: 12px;
+      line-height: 1.6;
+      color: #76879b;
+      text-align: center;
+    }
+
+    @media (max-width: 720px) {
+      .grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        padding-top: 55px;
+      }
+
+      h1 {
+        letter-spacing: -1.6px;
+      }
+
+      .section-heading {
+        align-items: start;
+        flex-direction: column;
+      }
+
+      .nav-link {
+        display: none;
+      }
+
+      .code-top {
+        align-items: flex-start;
+      }
+    }
+  
+.hero{padding:42px 0 16px}
+h1{line-height:1.08;font-size:clamp(38px,6vw,66px)}
+.how-to{margin-top:20px}
+.copy-btn{min-height:44px;background:linear-gradient(100deg,#59ddff,#ba98ff)}
+.code-top{flex-wrap:wrap;gap:8px}
+.disclaimer,footer{font-size:14px;color:var(--muted)}
+.categories{margin-top:20px}
+details{margin-top:14px;line-height:1.6}
+summary{cursor:pointer;color:#a8eaff}
+details button{margin:12px auto;display:block}
+dialog{background:var(--bg);color:white;border:1px solid var(--border);width:min(90%,560px);border-radius:16px}
+textarea{width:100%;font-size:16px;margin:12px 0}
+@media(max-width:720px){header{padding:18px 0}.hero{padding-top:28px}.hero p{font-size:16px}.how-to{padding:14px}.section-heading{gap:4px}.code-card{padding:16px}.category-link{padding:10px}.nav-link{display:block}.logo{font-size:16px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+<link rel="canonical" href="https://lillyliama.ai/el/christmas-prompts/">
+  
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LillyLiama.ai">
+  <meta property="og:title" content="20 Christmas AI Prompts για το ChatGPT | Learn AI with Lilly">
+  <meta property="og:description" content="Διάλεξε ένα από τα 20 δωρεάν prompts για το ChatGPT και φτιάξε χριστουγεννιάτικα πορτρέτα, στολίδια και κάρτες με τη φωτογραφία σου.">
+  <meta property="og:url" content="https://lillyliama.ai/el/christmas-prompts/">
+  <meta property="og:locale" content="el_GR">
+  <meta property="og:image" content="https://lillyliama.ai/logo.webp">
+  <meta property="og:image:alt" content="Λογότυπο LillyLiama.ai">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="20 Christmas AI Prompts για το ChatGPT | Learn AI with Lilly">
+  <meta name="twitter:description" content="Διάλεξε ένα από τα 20 δωρεάν prompts για το ChatGPT και φτιάξε χριστουγεννιάτικα πορτρέτα, στολίδια και κάρτες με τη φωτογραφία σου.">
+  <meta name="twitter:image" content="https://lillyliama.ai/logo.webp">
+  <meta name="twitter:image:alt" content="Λογότυπο LillyLiama.ai">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://lillyliama.ai/el/christmas-prompts/#webpage",
+      "url": "https://lillyliama.ai/el/christmas-prompts/",
+      "name": "20 Christmas AI Prompts για το ChatGPT | Learn AI with Lilly",
+      "description": "Διάλεξε ένα από τα 20 δωρεάν prompts για το ChatGPT και φτιάξε χριστουγεννιάτικα πορτρέτα, στολίδια και κάρτες με τη φωτογραφία σου.",
+      "inLanguage": "el",
+      "isPartOf": {
+        "@id": "https://lillyliama.ai/#website"
+      },
+      "about": {
+        "@id": "https://lillyliama.ai/#lilly"
+      }
+    }
+  ]
+}
+  </script>
+</head>
+
+<body>
+
+<header><div class="container nav"><a class="logo" href="/el/">Learn AI with <span>Lilly</span></a><a class="nav-link" href="/el/50-ai-codes/">50 AI Codes ↗</a></div></header>
+<main class="container">
+<section class="hero">
+<div class="eyebrow">❄ &nbsp; LILLYLIAMA.AI &nbsp; ❄</div>
+<h1>20 Christmas<br><span class="gradient">AI Prompts</span></h1>
+<p>Από μια καλοκαιρινή selfie σε μια γυάλινη χιονόμπαλα. Διάλεξε το σκηνικό σου και φτιάξε τη δική σου γιορτινή φωτογραφία.</p>
+<div class="how-to">Πάτησε <strong>«Αντιγραφή»</strong> στην κάρτα που σου αρέσει. Άνοιξε το <a href="https://chatgpt.com/" target="_blank" rel="noopener"><strong>ChatGPT ↗</strong></a>, ανέβασε τη φωτογραφία σου και στείλε το κείμενο που αντέγραψες. Κάθε κουμπί αντιγράφει το πλήρες prompt.
+<details><summary>Θέλεις να γράφεις μόνο τον κωδικό;</summary>
+<button class="copy-btn" id="all">Αντιγραφή λίστας και οδηγιών</button>
+Στείλε πρώτα τη λίστα στο ChatGPT. Στην ίδια συνομιλία, ανέβασε μια φωτογραφία και γράψε π.χ. <strong>/snowglobe</strong>. Για το μπισκοτόσπιτο χρησιμοποίησε φωτογραφία του σπιτιού σου και για το /santacam εικόνα του σαλονιού σου.</details></div>
+<nav class="categories" aria-label="Κατηγορίες"><a class="category-link" href="#group0">Πορτρέτα & ταξίδια</a>
+<a class="category-link" href="#group1">Λάμψη & εξώφυλλα</a>
+<a class="category-link" href="#group2">Κάρτες & μινιατούρες</a>
+<a class="category-link" href="#group3">Χριστουγεννιάτικες σκηνές</a>
+<a class="category-link" href="#group4">Στιλ & φαντασία</a></nav>
+</section>
+<section id="group0">
+<div class="section-heading"><h2>Πορτρέτα & ταξίδια</h2><span class="number">01–04</span></div>
+<div class="grid"><article class="code-card">
+<div class="code-top"><code>/snowqueen</code><button class="copy-btn" aria-label="Αντιγραφή /snowqueen">Αντιγραφή</button></div>
+<p>Μεταμόρφωσέ με σε Βασίλισσα του Χιονιού με κρυστάλλινο στέμμα, γαλάζιο βελούδινο φόρεμα και χιονισμένο παλάτι στο βάθος.</p>
+</article>
+<article class="code-card">
+<div class="code-top"><code>/northpole</code><button class="copy-btn" aria-label="Αντιγραφή /northpole">Αντιγραφή</button></div>
+<p>Βάλε με στον πάγκο του εργαστηρίου του Άγιου Βασίλη να τυλίγω δώρα. Πίσω μου ο Άγιος Βασίλης ζωγραφίζει ένα ξύλινο τρενάκι.</p>
+</article>
+<article class="code-card">
+<div class="code-top"><code>/christmasvillage</code><button class="copy-btn" aria-label="Αντιγραφή /christmasvillage">Αντιγραφή</button></div>
+<p>Τοποθέτησέ με στην πλατεία ενός χιονισμένου χωριού των Άλπεων, δίπλα στο στολισμένο έλατο, με φωτισμένα σαλέ στο βάθος.</p>
+</article>
+<article class="code-card">
+<div class="code-top"><code>/santasleigh</code><button class="copy-btn" aria-label="Αντιγραφή /santasleigh">Αντιγραφή</button></div>
+<p>Δείξε με να βγάζω selfie με τον Άγιο Βασίλη στο έλκηθρό του. Μπροστά μας πετούν οι τάρανδοι και χαμηλά φαίνεται ένα φωτισμένο χωριό.</p>
+</article></div></section>
+<section id="group1">
+<div class="section-heading"><h2>Λάμψη & εξώφυλλα</h2><span class="number">05–08</span></div>
+<div class="grid"><article class="code-card">
+<div class="code-top"><code>/goldenxmas</code><button class="copy-btn" aria-label="Αντιγραφή /goldenxmas">Αντιγραφή</button></div>
+<p>Δημιούργησε ένα κομψό πορτρέτο μου με σατέν σε σαμπανιζέ αποχρώσεις, χρυσά στολίδια και ζεστό φως κεριών.</p>
+</article>
+<article class="code-card">
+<div class="code-top"><code>/xmascover</code><button class="copy-btn" aria-label="Αντιγραφή /xmascover">Αντιγραφή</button></div>
+<p>Κάνε τη φωτογραφία μου εξώφυλλο γιορτινού περιοδικού με τίτλο «Christmas Magic», βελούδινο σακάκι και φόντο με χρυσά φωτάκια. Άφησε το πρόσωπο ακάλυπτο.</p>
+</article>
+<article class="code-card">
+<div class="code-top"><code>/newyear2027</code><button class="copy-btn" aria-label="Αντιγραφή /newyear2027">Αντιγραφή</button></div>
+<p>Φτιάξε πρωτοχρονιάτικη κάρτα με εμένα σε ταράτσα της Αθήνας, πυροτεχνήματα πάνω από την Ακρόπολη και την ευχή «Καλή Χρονιά 2027» με χρυσά γράμματα.</p>
+</article>
+<article class="code-card">
+<div class="code-top"><code>/luxuryxmas</code><button class="copy-btn" aria-label="Αντιγραφή /luxuryxmas">Αντιγραφή</button></div>
+<p>Φωτογράφισέ με με κομψό βραδινό ντύσιμο δίπλα σε πέτρινο τζάκι πολυτελούς σαλέ. Έξω από την τζαμαρία χιονίζει.</p>
+</article></div></section>
+<section id="group2">
+<div class="section-heading"><h2>Κάρτες & μινιατούρες</h2><span class="number">09–12</span></div>
+<div class="grid"><article class="code-card">
+<div class="code-top"><code>/snowglobe</code><button class="copy-btn" aria-label="Αντιγραφή /snowglobe">Αντιγραφή</button></div>
+<p>Βάλε όλα τα πρόσωπα της φωτογραφίας μέσα σε μια γυάλινη χιονόμπαλα με ξύλινη βάση, μικρά σαλέ και χιόνι. Δείξε ολόκληρη τη σφαίρα.</p>
+</article>
+<article class="code-card">
+<div class="code-top"><code>/christmascard</code><button class="copy-btn" aria-label="Αντιγραφή /christmascard">Αντιγραφή</button></div>
+<p>Κάνε την οικογενειακή μας φωτογραφία γιορτινή κάρτα με κλαδιά ελάτου και την ευχή «Καλά Χριστούγεννα!». Ρώτησέ με ποια ονόματα να προσθέσεις.</p>
+</article>
+<article class="code-card">
+<div class="code-top"><code>/ornament</code><button class="copy-btn" aria-label="Αντιγραφή /ornament">Αντιγραφή</button></div>
+<p>Ζωγράφισε το πορτρέτο μου στο χέρι πάνω σε μια γυάλινη χριστουγεννιάτικη μπάλα. Δείξε το στολίδι σε κοντινό πλάνο, κρεμασμένο με κόκκινη κορδέλα.</p>
+</article>
+<article class="code-card">
+<div class="code-top"><code>/christmasminiature</code><button class="copy-btn" aria-label="Αντιγραφή /christmasminiature">Αντιγραφή</button></div>
+<p>Φτιάξε μια συλλεκτική φιγούρα που μου μοιάζει μέσα σε γιορτινό κουτί με διάφανο παράθυρο. Πρόσθεσε ένα μικρό έλκηθρο και μια κούπα σοκολάτα ως αξεσουάρ.</p>
+</article></div></section>
+<section id="group3">
+<div class="section-heading"><h2>Χριστουγεννιάτικες σκηνές</h2><span class="number">13–16</span></div>
+<div class="grid"><article class="code-card">
+<div class="code-top"><code>/christmasmagic</code><button class="copy-btn" aria-label="Αντιγραφή /christmasmagic">Αντιγραφή</button></div>
+<p>Βάλε με σε ένα χιονισμένο δάσος. Μια χρυσή κορδέλα φωτός τυλίγει ένα έλατο και σχηματίζει ένα αστέρι στην κορυφή.</p>
+</article>
+<article class="code-card">
+<div class="code-top"><code>/gingerbreadhouse</code><button class="copy-btn" aria-label="Αντιγραφή /gingerbreadhouse">Αντιγραφή</button></div>
+<p>Μεταμόρφωσε το σπίτι της φωτογραφίας σε μπισκοτόσπιτο. Κράτησε το σχήμα, τις πόρτες και τα παράθυρα. Πρόσθεσε γλάσο στη στέγη και καραμέλες στον κήπο.</p>
+</article>
+<article class="code-card">
+<div class="code-top"><code>/santacam</code><button class="copy-btn" aria-label="Αντιγραφή /santacam">Αντιγραφή</button></div>
+<p>Διατήρησε τη διαρρύθμιση του σαλονιού μου και πρόσθεσε τον Άγιο Βασίλη να αφήνει δώρα κάτω από το δέντρο. Δώσε την αίσθηση νυχτερινής λήψης από κάμερα ασφαλείας.</p>
+</article>
+<article class="code-card">
+<div class="code-top"><code>/lapland</code><button class="copy-btn" aria-label="Αντιγραφή /lapland">Αντιγραφή</button></div>
+<p>Βάλε με στη Λαπωνία με ζεστό παλτό, δίπλα σε έναν τάρανδο. Πράσινες και μωβ λωρίδες από το Βόρειο Σέλας φωτίζουν τον ουρανό.</p>
+</article></div></section>
+<section id="group4">
+<div class="section-heading"><h2>Στιλ & φαντασία</h2><span class="number">17–20</span></div>
+<div class="grid"><article class="code-card">
+<div class="code-top"><code>/elf</code><button class="copy-btn" aria-label="Αντιγραφή /elf">Αντιγραφή</button></div>
+<p>Μεταμόρφωσέ με σε ξωτικό του Άγιου Βασίλη με πράσινο σκουφί και κόκκινο γιλέκο, ανάμεσα σε πολύχρωμα κουτιά με δώρα.</p>
+</article>
+<article class="code-card">
+<div class="code-top"><code>/christmasmovie</code><button class="copy-btn" aria-label="Αντιγραφή /christmasmovie">Αντιγραφή</button></div>
+<p>Δημιούργησε αφίσα χριστουγεννιάτικης ταινίας με εμένα στον πρωταγωνιστικό ρόλο, σε χιονισμένο σταθμό τρένου. Βάλε τίτλο «Το τελευταίο τρένο των Χριστουγέννων».</p>
+</article>
+<article class="code-card">
+<div class="code-top"><code>/vintagexmas</code><button class="copy-btn" aria-label="Αντιγραφή /vintagexmas">Αντιγραφή</button></div>
+<p>Ταξίδεψέ με στα Χριστούγεννα της δεκαετίας του 1950. Διάλεξε ρούχα εποχής, ένα παλιό ραδιόφωνο και απαλά χρώματα φωτογραφικού φιλμ.</p>
+</article>
+<article class="code-card">
+<div class="code-top"><code>/lordoftheringsqueenofelves</code><button class="copy-btn" aria-label="Αντιγραφή /lordoftheringsqueenofelves">Αντιγραφή</button></div>
+<p>Μεταμόρφωσέ με σε Βασίλισσα των Ξωτικών στο Ρίβεντελ του Άρχοντα των Δαχτυλιδιών, με σμαραγδένιο μανδύα, ασημένιο διάδημα και καταρράκτες στο βάθος.</p>
+</article></div></section>
+<div class="disclaimer">Οι κωδικοί είναι συντομεύσεις που ορίζεις στη συνομιλία σου. Δεν αποτελούν επίσημες εντολές του ChatGPT. Το αποτέλεσμα και η ομοιότητα με τη φωτογραφία μπορεί να διαφέρουν.</div>
+</main>
+<footer>Καλά Χριστούγεννα και καλή δημιουργία!<br>© 2026 <a href="/el/">Lilly Liama</a> · AI Consultant &amp; Educator</footer>
+<dialog><form method="dialog">Επίλεξε το κείμενο και πάτησε «Αντιγραφή» στη συσκευή σου.<textarea aria-label="Κείμενο για αντιγραφή" readonly rows="9"></textarea><button class="copy-btn">Κλείσιμο</button></form></dialog>
+<script>
+const cards = [...document.querySelectorAll('article')];
+const style = 'Χρησιμοποίησε κάθετο κάδρο 9:16, κινηματογραφικό φωτισμό και φωτορεαλιστικές λεπτομέρειες. Όπου υπάρχουν πρόσωπα, διατήρησε όσο γίνεται τα χαρακτηριστικά, την ηλικία και την έκφρασή τους. Μην προσθέσεις κείμενο εκτός αν ζητείται.';
+const setup = 'Στην ίδια συνομιλία, κάθε φορά που σου στέλνω φωτογραφία με έναν από τους παρακάτω κωδικούς, επεξεργάσου την σύμφωνα με την αντίστοιχη περιγραφή. '+style+'\n'+cards.map(c=>c.querySelector('code').textContent+' — '+c.querySelector('p').textContent).join('\n');
+async function copy(button,text){
+  try { await navigator.clipboard.writeText(text); }
+  catch {
+    const dialog=document.querySelector('dialog'), field=dialog.querySelector('textarea');
+    field.value=text;
+    dialog.showModal();
+    field.focus();
+    field.select();
+    return;
+  }
+  clearTimeout(button.timer);
+  button.classList.add('copied');
+  button.textContent='Έτοιμο ✓';
+  button.timer=setTimeout(()=>{
+    button.classList.remove('copied');
+    button.textContent=button.id==='all'?'Αντιγραφή λίστας και οδηγιών':'Αντιγραφή';
+  },1800);
+}
+cards.forEach(card=>{
+  const button=card.querySelector('button');
+  button.onclick=()=>copy(button,'Επεξεργάσου τη φωτογραφία που ανέβασα. '+card.querySelector('p').textContent+' '+style);
+});
+document.querySelector('#all').onclick=e=>copy(e.currentTarget,setup);
+</script>
+</body></html>
